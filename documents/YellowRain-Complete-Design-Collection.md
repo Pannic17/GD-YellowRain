@@ -29538,7 +29538,7 @@ Common UI 或标准 UMG
 
 # 原聊天生成图稿
 
-> 原始概念参考，非游戏实机。后续用户修订优先，历史方案保留演进语境。
+> 原始概念参考，非游戏实机。布局与婚礼符号仅收录最后一版，其他内容以设计文档为准。
 
 ## 蝴蝶镇河流两岸布局 · 修订版
 
@@ -29559,16 +29559,6 @@ Common UI 或标准 UMG
 ![婚礼六符号 · 六边形与 Maya 元素](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-symbols-hexagon.png)
 
 来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
-
-## 蝴蝶镇城市布局 · 初版
-
-版本：历史方案
-
-同组建筑参考的初版城市图。用户随后指出广场和教堂与河流的关系不合理，并要求两岸重新布局；阅读时以修订版与后续文字要求为准。
-
-![蝴蝶镇城市布局 · 初版](https://pannic17.github.io/GD-YellowRain/images/originals/town-layout-initial.png)
-
-来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
 
 ## Zócalo / Mayor 广场
 
@@ -29627,25 +29617,5 @@ Common UI 或标准 UMG
 婚纱随仪式推进转化的原始视觉定调，包含新人服装、材质、色彩和灰蛾 / 黄蝶关系。
 
 ![灰蛾婚纱与祝福转化 · 概念板](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-moth-veil.png)
-
-来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
-
-## 婚礼六符号 · 纹章初版
-
-版本：历史方案
-
-早期繁复纹章方向。用户随后要求简洁、可辨识的 modern art 风格，此图仅保留设计演进记录。
-
-![婚礼六符号 · 纹章初版](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-symbols-ornate.png)
-
-来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
-
-## 婚礼六符号 · 现代图形探索
-
-版本：历史方案
-
-简化图形的中间版本。用户随后要求统一六边形轮廓，并继续修改 Seating 与 Blessing；后续修订见六边形版本。
-
-![婚礼六符号 · 现代图形探索](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-symbols-modern.png)
 
 来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
