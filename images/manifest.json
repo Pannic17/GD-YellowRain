@@ -1,0 +1,292 @@
+[
+  {
+    "id": "town-layout-revised",
+    "title": "蝴蝶镇河流两岸布局 · 修订版",
+    "category": "城镇与建筑",
+    "status": "后续修订",
+    "caption": "广场与教堂落在一侧陆地，火车站、邮局和庄园位于另一侧。保留原图中的地图、建筑索引和自然蝴蝶形态研究。",
+    "topics": [
+      "art",
+      "butterfly",
+      "world"
+    ],
+    "documents": [
+      "butterfly-town-gdd",
+      "project-brief",
+      "discussion-6a583fc6",
+      "discussion-6a584bb6"
+    ],
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceSequence": 7,
+    "originalName": "蝴蝶镇的古老地图.png",
+    "file": "images/originals/town-layout-revised.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 3313952,
+    "sha256": "f8d35fed8bfa7cf6e9588a3216fbf6f8055bed861db36242b4749dacdb54982a",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "wedding-symbols-hexagon",
+    "title": "婚礼六符号 · 六边形与 Maya 元素",
+    "category": "婚礼与符号",
+    "status": "后续修订",
+    "caption": "对应后续用户修订：统一六边形轮廓，融入 Maya 元素；Seating 简化为一把椅子，Blessing 不放入新人。图中图形保留原生成结果。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "wedding-blessing",
+      "wedding-visual",
+      "discussion-6a6833c4"
+    ],
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceSequence": 4,
+    "originalName": "六边形婚礼仪式符号图鉴.png",
+    "file": "images/originals/wedding-symbols-hexagon.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1810326,
+    "sha256": "88ec61d0b15333498906a50f029bf592b98cfba8361db53e5834e3fa88f2bb7f",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "town-layout-initial",
+    "title": "蝴蝶镇城市布局 · 初版",
+    "category": "城镇与建筑",
+    "status": "历史方案",
+    "caption": "同组建筑参考的初版城市图。用户随后指出广场和教堂与河流的关系不合理，并要求两岸重新布局；阅读时以修订版与后续文字要求为准。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "butterfly-town-gdd",
+      "discussion-6a583fc6",
+      "discussion-6a584bb6"
+    ],
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceSequence": 1,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_10_23-1.png",
+    "file": "images/originals/town-layout-initial.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 3319738,
+    "sha256": "230a205432202b00d6b78d5d4d230cf43fa404c6e091c77b3c9a039429d717fc",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "zocalo-square",
+    "title": "Zócalo / Mayor 广场",
+    "category": "城镇与建筑",
+    "status": "参考稿",
+    "caption": "传统拉美城镇广场的建筑、生活尺度与装饰参考。属于原聊天生成的六图建筑组。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "butterfly-town-gdd",
+      "discussion-6a583fc6",
+      "discussion-6a584bb6"
+    ],
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceSequence": 2,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_10_24-2.png",
+    "file": "images/originals/zocalo-square.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 3211592,
+    "sha256": "8b0b206012fdc32db880deabf0d2bba177db2571c0e89a7be7bade0b99854b27",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "town-church",
+    "title": "教堂建筑参考",
+    "category": "城镇与建筑",
+    "status": "参考稿",
+    "caption": "教堂立面、宗教空间及传统城镇建筑语言参考；用于对照婚礼文档的空间与视觉描述。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "butterfly-town-gdd",
+      "wedding-blessing",
+      "wedding-visual",
+      "discussion-6a583fc6",
+      "discussion-6a584bb6"
+    ],
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceSequence": 3,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_10_25-3.png",
+    "file": "images/originals/town-church.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 3190562,
+    "sha256": "22ac84a270c0679f188ae9efd829fc8c4a312f11d653a5a7b0c3a048c903605c",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "railway-station",
+    "title": "火车站建筑参考",
+    "category": "城镇与建筑",
+    "status": "参考稿",
+    "caption": "地方建筑底色与少量现代主义、Art Deco 细节的关系参考。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "butterfly-town-gdd",
+      "discussion-6a583fc6",
+      "discussion-6a584bb6"
+    ],
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceSequence": 4,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_10_26-4.png",
+    "file": "images/originals/railway-station.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 2895363,
+    "sha256": "2f480dabfcf71a57516d960547a1f055ae4211d6b80a02c5d8700461f02c7ee7",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "ruined-manor",
+    "title": "破败庄园建筑参考",
+    "category": "城镇与建筑",
+    "status": "参考稿",
+    "caption": "庄园体量、残损立面、植被与记忆空间的视觉参考；关联庄园最终战设计。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "butterfly-town-gdd",
+      "discussion-6a6833c4",
+      "discussion-6a583fc6",
+      "discussion-6a584bb6"
+    ],
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceSequence": 5,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_10_27-5.png",
+    "file": "images/originals/ruined-manor.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 3114525,
+    "sha256": "04014a07649297d8e02f9f57bb6cc4a10a8c3b5c37a318f95701fd1cbd8630d2",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "manor-garden",
+    "title": "庄园花园与蝴蝶几何",
+    "category": "城镇与建筑",
+    "status": "参考稿",
+    "caption": "花园路径、喷泉、植被、宗教物件与蝴蝶状几何的空间参考。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "butterfly-town-gdd",
+      "discussion-6a583fc6",
+      "discussion-6a584bb6"
+    ],
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceSequence": 6,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_10_28-6.png",
+    "file": "images/originals/manor-garden.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 3000387,
+    "sha256": "acd8b62cbc5a7a4cb9284e74810528c74afcae08a2bac6b14920e11e2f389583",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "wedding-moth-veil",
+    "title": "灰蛾婚纱与祝福转化 · 概念板",
+    "category": "婚礼与符号",
+    "status": "参考稿",
+    "caption": "婚纱随仪式推进转化的原始视觉定调，包含新人服装、材质、色彩和灰蛾 / 黄蝶关系。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "wedding-blessing",
+      "wedding-design-notes",
+      "wedding-visual",
+      "discussion-6a6833c4"
+    ],
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceSequence": 1,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_11_09-1.png",
+    "file": "images/originals/wedding-moth-veil.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 2629256,
+    "sha256": "208f64a57086f5bb5c2dbc3d2078503703a34d592efce02d2834dc8fd2bb1048",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "wedding-symbols-ornate",
+    "title": "婚礼六符号 · 纹章初版",
+    "category": "婚礼与符号",
+    "status": "历史方案",
+    "caption": "早期繁复纹章方向。用户随后要求简洁、可辨识的 modern art 风格，此图仅保留设计演进记录。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "wedding-visual",
+      "discussion-6a6833c4"
+    ],
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceSequence": 2,
+    "originalName": "ChatGPT 图像 2026年12月7日 18_11_10-2.png",
+    "file": "images/originals/wedding-symbols-ornate.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 2585391,
+    "sha256": "31d0b13e4d2f1fdc479488f8db0a679946e04d16290adb33a5a0b09b795ed510",
+    "capturedOn": "2026-12-07"
+  },
+  {
+    "id": "wedding-symbols-modern",
+    "title": "婚礼六符号 · 现代图形探索",
+    "category": "婚礼与符号",
+    "status": "历史方案",
+    "caption": "简化图形的中间版本。用户随后要求统一六边形轮廓，并继续修改 Seating 与 Blessing；后续修订见六边形版本。",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "documents": [
+      "wedding-visual",
+      "discussion-6a6833c4"
+    ],
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceSequence": 3,
+    "originalName": "{_title___教堂婚礼符号图鉴_}.png",
+    "file": "images/originals/wedding-symbols-modern.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1418937,
+    "sha256": "f58cb6e10d3ec8393f71ce097be522802cea73bf8f0286435bba197c85ac5f92",
+    "capturedOn": "2026-12-07"
+  }
+]

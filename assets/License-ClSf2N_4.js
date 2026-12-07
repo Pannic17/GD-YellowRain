@@ -1,4 +1,4 @@
-import{C as e,D as t,I as n,P as r,T as i,j as a,k as o,v as s,w as c,x as l}from"./index-BsdTevwh.js";var u=`YELLOW RAIN — Proprietary License / 专有许可
+import{A as e,D as t,H as n,I as r,P as i,W as a,j as o,k as s,w as c,z as l}from"./index-DI2QABid.js";var u=`YELLOW RAIN — Proprietary License / 专有许可
 
 Copyright (c) 2026 Pannic17. All rights reserved.
 版权所有 (c) 2026 Pannic17。保留所有权利。
@@ -75,4 +75,4 @@ and does not expand the rights actually held by the rights holder.
 Contact the rights holder through the Pannic17 GitHub account identified by
 this repository, describing the material, intended use and distribution scope,
 and obtain written permission before reuse. Silence is not permission.
-`,d={class:`chapter-page license-page`},f={class:`breadcrumb`},p={class:`license-downloads`},m=[`href`],h=[`href`],g={class:`license-text`},_=i({__name:`License`,setup(i){return(i,_)=>{let v=o(`RouterLink`);return t(),l(`article`,d,[s(`div`,f,[c(v,{to:`/`},{default:a(()=>[..._[0]||=[e(`项目档案`,-1)]]),_:1}),_[1]||=s(`span`,null,`/`,-1),_[2]||=e(`版权与使用限制`,-1)]),_[3]||=s(`header`,{class:`chapter-header`},[s(`p`,{class:`eyebrow`},`COPYRIGHT & PERMISSIONS`),s(`h1`,null,`可以阅读，复用需要授权。`),s(`p`,null,`© 2026 Pannic17。保留所有权利。本项目采用与 AllPower 相同的专有许可；公开可见不代表开源。法定例外、第三方权利及 GitHub 平台权限依下列条款处理。`)],-1),s(`div`,p,[s(`a`,{href:`${r(`./`)}LICENSE.txt`,download:``},`下载完整许可 ↓`,8,m),s(`a`,{href:`${r(`./`)}THIRD_PARTY_NOTICES.txt`},`第三方软件许可 ↗`,8,h)]),s(`pre`,g,n(r(u)),1)])}}});export{_ as default};
+`,d={class:`chapter-page license-page`},f={class:`breadcrumb`},p={class:`license-downloads`},m=[`href`],h=[`href`],g={class:`license-text`},_=o({__name:`License`,setup(o){return(o,_)=>{let v=r(`RouterLink`);return i(),t(`article`,d,[c(`div`,f,[e(v,{to:`/`},{default:l(()=>[..._[0]||=[s(`项目档案`,-1)]]),_:1}),_[1]||=c(`span`,null,`/`,-1),_[2]||=s(`版权与使用限制`,-1)]),_[3]||=c(`header`,{class:`chapter-header`},[c(`p`,{class:`eyebrow`},`COPYRIGHT & PERMISSIONS`),c(`h1`,null,`可以阅读，复用需要授权。`),c(`p`,null,`© 2026 Pannic17。保留所有权利。本项目采用与 AllPower 相同的专有许可；公开可见不代表开源。法定例外、第三方权利及 GitHub 平台权限依下列条款处理。`)],-1),c(`div`,p,[c(`a`,{href:`${n(`./`)}LICENSE.txt`,download:``},`下载完整许可 ↓`,8,m),c(`a`,{href:`${n(`./`)}THIRD_PARTY_NOTICES.txt`},`第三方软件许可 ↗`,8,h)]),c(`pre`,g,a(n(u)),1)])}}});export{_ as default};
