@@ -1,6 +1,9 @@
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 const entries = JSON.parse(await readFile(new URL('../source-documents/image-provenance.json', import.meta.url), 'utf8'));
+const expectedFiles = new Set(entries.map(image => image.file.split('/').at(-1)));
+const publishedFiles = await readdir(new URL('../public/images/originals/',import.meta.url));
+if (publishedFiles.length !== expectedFiles.size || publishedFiles.some(file => !expectedFiles.has(file))) throw new Error('Public image files do not match the active artwork manifest.');
 const signatures = new Set();
 for (const image of entries) {
   if (!/^images\/originals\/[a-z0-9-]+\.png$/.test(image.file)) throw new Error(`Invalid image path: ${image.file}`);

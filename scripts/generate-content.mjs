@@ -23,7 +23,7 @@ await writeFile(new URL('../src/documents-index.json', import.meta.url), JSON.st
 await writeFile(new URL('../src/content-report.json', import.meta.url), JSON.stringify(report,null,2)+'\n');
 await writeFile(new URL('../src/archive-index.json', import.meta.url), JSON.stringify(index,null,2)+'\n');
 const artwork = JSON.parse(await readFile(new URL('../source-documents/image-provenance.json', import.meta.url), 'utf8'));
-sections.push('\n\n---\n\n# 原聊天生成图稿', '> 原始概念参考，非游戏实机。后续用户修订优先，历史方案保留演进语境。');
+sections.push('\n\n---\n\n# 原聊天生成图稿', '> 原始概念参考，非游戏实机。布局与婚礼符号仅收录最后一版，其他内容以设计文档为准。');
 for (const image of artwork) sections.push(`## ${image.title}`, `版本：${image.status}\n\n${image.caption}`, `![${image.title}](https://pannic17.github.io/GD-YellowRain/${image.file})`, `来源：${image.sourceUrl}`);
 await writeFile(new URL('YellowRain-Complete-Design-Collection.md', output), sections.join('\n\n'));
 console.log(`Prepared ${documents.length} complete documents (${report.primaryDocuments} original outputs), ${report.characters} characters and ${report.coreTables} core tables.`);

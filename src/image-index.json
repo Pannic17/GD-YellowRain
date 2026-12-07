@@ -54,32 +54,6 @@
     "capturedOn": "2026-12-07"
   },
   {
-    "id": "town-layout-initial",
-    "title": "蝴蝶镇城市布局 · 初版",
-    "category": "城镇与建筑",
-    "status": "历史方案",
-    "caption": "同组建筑参考的初版城市图。用户随后指出广场和教堂与河流的关系不合理，并要求两岸重新布局；阅读时以修订版与后续文字要求为准。",
-    "topics": [
-      "art",
-      "butterfly"
-    ],
-    "documents": [
-      "butterfly-town-gdd",
-      "discussion-6a583fc6",
-      "discussion-6a584bb6"
-    ],
-    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
-    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
-    "sourceSequence": 1,
-    "originalName": "ChatGPT 图像 2026年12月7日 18_10_23-1.png",
-    "file": "images/originals/town-layout-initial.png",
-    "width": 1448,
-    "height": 1086,
-    "bytes": 3319738,
-    "sha256": "230a205432202b00d6b78d5d4d230cf43fa404c6e091c77b3c9a039429d717fc",
-    "capturedOn": "2026-12-07"
-  },
-  {
     "id": "zocalo-square",
     "title": "Zócalo / Mayor 广场",
     "category": "城镇与建筑",
@@ -237,56 +211,6 @@
     "height": 1086,
     "bytes": 2629256,
     "sha256": "208f64a57086f5bb5c2dbc3d2078503703a34d592efce02d2834dc8fd2bb1048",
-    "capturedOn": "2026-12-07"
-  },
-  {
-    "id": "wedding-symbols-ornate",
-    "title": "婚礼六符号 · 纹章初版",
-    "category": "婚礼与符号",
-    "status": "历史方案",
-    "caption": "早期繁复纹章方向。用户随后要求简洁、可辨识的 modern art 风格，此图仅保留设计演进记录。",
-    "topics": [
-      "art",
-      "butterfly"
-    ],
-    "documents": [
-      "wedding-visual",
-      "discussion-6a6833c4"
-    ],
-    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
-    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
-    "sourceSequence": 2,
-    "originalName": "ChatGPT 图像 2026年12月7日 18_11_10-2.png",
-    "file": "images/originals/wedding-symbols-ornate.png",
-    "width": 1448,
-    "height": 1086,
-    "bytes": 2585391,
-    "sha256": "31d0b13e4d2f1fdc479488f8db0a679946e04d16290adb33a5a0b09b795ed510",
-    "capturedOn": "2026-12-07"
-  },
-  {
-    "id": "wedding-symbols-modern",
-    "title": "婚礼六符号 · 现代图形探索",
-    "category": "婚礼与符号",
-    "status": "历史方案",
-    "caption": "简化图形的中间版本。用户随后要求统一六边形轮廓，并继续修改 Seating 与 Blessing；后续修订见六边形版本。",
-    "topics": [
-      "art",
-      "butterfly"
-    ],
-    "documents": [
-      "wedding-visual",
-      "discussion-6a6833c4"
-    ],
-    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
-    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
-    "sourceSequence": 3,
-    "originalName": "{_title___教堂婚礼符号图鉴_}.png",
-    "file": "images/originals/wedding-symbols-modern.png",
-    "width": 1448,
-    "height": 1086,
-    "bytes": 1418937,
-    "sha256": "f58cb6e10d3ec8393f71ce097be522802cea73bf8f0286435bba197c85ac5f92",
     "capturedOn": "2026-12-07"
   }
 ]

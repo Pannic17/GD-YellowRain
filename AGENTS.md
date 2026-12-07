@@ -16,3 +16,5 @@
 - Do not publish, commit or push without a corresponding user request.
 - Git remote: `https://github.com/Pannic17/GD-YellowRain.git`; `main` owns source, `gh-pages` owns generated static output. Publishing uses `publish-pages.ps1` in an isolated checkout, with no force push.
 - The project uses AllPower's bilingual proprietary license with the Yellow Rain project name. Preserve the copyright footer, license page and independent third-party notices generated during the build.
+
+- User correction on 2026-12-07: retain only the last town layout and wedding symbol images. The active image manifest, public originals, document galleries and downloadable compendium must exclude town-layout-initial, wedding-symbols-ornate and wedding-symbols-modern. Keep the revised river-bank layout and hexagonal Maya symbols; other building and veil references remain. Original conversation text is preserved.
