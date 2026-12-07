@@ -11,3 +11,5 @@
 - Grey Wing and the later Grey Veil wedding discussion are separate historical directions until the user confirms their relationship.
 - The vector illustration and resource interaction are webpage concepts, not gameplay capture or implementation evidence.
 - Do not publish, commit or push without a corresponding user request.
+- Git remote: `https://github.com/Pannic17/GD-YellowRain.git`; `main` owns source, `gh-pages` owns generated static output. Publishing uses `publish-pages.ps1` in an isolated checkout, with no force push.
+- The project uses AllPower's bilingual proprietary license with the Yellow Rain project name. Preserve the copyright footer, license page and independent third-party notices generated during the build.

@@ -10,4 +10,14 @@
 - Browser console inspection returned no error or warning entries during the checked interactions.
 - The collapsed mobile navigation is hidden from focus/accessibility navigation.
 - Raw archive: 14 conversations, 52 readable turns, 97 text messages. One reply reaches the 20,000-character limit. Unavailable earlier turns and images are explicitly disclosed in the website and README.
-- The development server listens on `127.0.0.1:5173`; no publication or remote push was performed.
+- The local development server listens on `127.0.0.1:5173`.
+
+## Git and GitHub Pages publication
+
+- Repository: `https://github.com/Pannic17/GD-YellowRain`.
+- Source commit: `858c4ba` on `main`; publishing commit: `90385a0` on `gh-pages`.
+- The project license matches AllPower's bilingual proprietary license with only `ALL POWER` replaced by `YELLOW RAIN`.
+- The production build includes the full project license and runtime third-party license notices.
+- Pages uses the `gh-pages` branch root and serves `https://pannic17.github.io/GD-YellowRain/`.
+- The live homepage returned HTTP 200. The license route rendered the complete notice; the archive loaded all 14 available conversations, and searching for `Bloom` returned five matching discussions.
+- The browser console returned no errors or warnings in the checked live interactions.

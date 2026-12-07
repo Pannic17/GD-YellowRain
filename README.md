@@ -32,7 +32,7 @@ npm.cmd run preview
 
 仓库：<https://github.com/Pannic17/GD-YellowRain>。
 
-`main` 保存源代码，`gh-pages` 保存静态构建产物，Pages 发布来源设为 `gh-pages` 根目录。预期网址：<https://pannic17.github.io/GD-YellowRain/>。
+`main` 保存源代码，`gh-pages` 保存静态构建产物，Pages 发布来源设为 `gh-pages` 根目录。已上线网址：<https://pannic17.github.io/GD-YellowRain/>。2026-12-07 已验证首页、版权页、聊天档案和线上搜索。
 
 在项目目录执行：
 
