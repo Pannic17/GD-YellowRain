@@ -2,6 +2,7 @@
 import { ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { chapters } from './content';
+import { documents } from './documents';
 const route = useRoute();
 const open = ref(false);
 watch(() => route.fullPath, () => { open.value = false; });
@@ -20,6 +21,7 @@ function focusMain() { const main = document.getElementById('main'); main?.focus
     <div class="sidebar-intro"><span class="eyebrow">FIELD NOTES</span><h2>关于世界，<br>和它记得的一切。</h2></div>
     <nav aria-label="设计档案目录">
       <RouterLink to="/" class="nav-home" exact-active-class="current">项目总览 <span>↗</span></RouterLink>
+      <RouterLink to="/documents" class="nav-documents" active-class="current">完整文档库 <span class="pill">{{ documents.length }}</span></RouterLink>
       <div v-for="group in groups" :key="group" class="nav-group"><h3>{{ group }}</h3><RouterLink v-for="item in chapters.filter(c => c.category === group)" :key="item.slug" :to="`/design/${item.slug}`" active-class="current"><span class="nav-number">{{ item.number }}</span>{{ item.en.split(' / ')[0] === 'THE WORLD & ITS MEMORY' ? '世界与旅程' : ({motifs:'意象图谱', art:'美术与参考', abilities:'能力与生态', butterfly:'蝴蝶镇与显现', ice:'冰块镇', letters:'信件镇', bar:'酒吧长谈', narrative:'叙事与程序框架', production:'生产与验收'} as Record<string,string>)[item.slug] }}<span class="nav-dot">·</span></RouterLink></div>
       <RouterLink to="/archive" class="nav-archive" active-class="current"><span>▤</span> 对话档案 <span class="pill">14</span></RouterLink>
     </nav>

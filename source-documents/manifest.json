@@ -1,0 +1,316 @@
+[
+  {
+    "slug": "project-brief",
+    "title": "Yellow Rain 项目概设与设计指令",
+    "kind": "输出文档",
+    "topics": [
+      "world",
+      "motifs",
+      "art",
+      "abilities",
+      "butterfly",
+      "production"
+    ],
+    "file": "documents/project-brief.md",
+    "sourceId": "6a58378d-2f30-83ea-8818-b4eb7161fbff",
+    "sourceUrl": "https://chatgpt.com/c/6a58378d-2f30-83ea-8818-b4eb7161fbff",
+    "description": "按原生成文档完整收录，保留章节、流程和细节。",
+    "note": "保留概设阶段的能力体系；蝴蝶镇六能力的后续细则以核心交互系统文档为准。",
+    "download": null
+  },
+  {
+    "slug": "butterfly-town-gdd",
+    "title": "蝴蝶镇完整设计文档",
+    "kind": "输出文档",
+    "topics": [
+      "butterfly",
+      "world",
+      "production"
+    ],
+    "file": "documents/butterfly-town-gdd.md",
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "description": "原始完整 Word：从玫瑰园开场、中段 Ritual，到教堂婚礼、庄园 Boss 与 Post 收尾；含世界建设、制作约束和验收标准。",
+    "note": "这是整合阶段原稿。其后的街区关卡、婚礼成功完成版、六能力细则与符号修订分别在后续文档中补充或覆盖。",
+    "download": "documents/Yellow_Rain_蝴蝶镇完整设计文档.docx"
+  },
+  {
+    "slug": "core-interaction",
+    "title": "蝴蝶镇核心交互、能力与飞蛾群体系统",
+    "kind": "输出文档",
+    "topics": [
+      "abilities",
+      "butterfly"
+    ],
+    "file": "documents/core-interaction.md",
+    "sourceId": "6a6b1112-f714-83ea-b417-eaca9345facd",
+    "sourceUrl": "https://chatgpt.com/c/6a6b1112-f714-83ea-b417-eaca9345facd",
+    "description": "完整 Word 原稿：23 章、10 项 Encounter Outline、20 张表。覆盖六能力、Boids、节点资源、敌人层级与原型参数。",
+    "note": "Concept Framework v1.0。文档明确 Snap 保留基础版本；实际数值仍需原型验证。",
+    "download": "documents/Yellow_Rain_Butterfly_Town_Core_Interaction_System.docx"
+  },
+  {
+    "slug": "separated-quarter",
+    "title": "平房街区关卡：我们之间的街道",
+    "kind": "输出文档",
+    "topics": [
+      "butterfly"
+    ],
+    "file": "documents/separated-quarter.md",
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "description": "按原生成文档完整收录，保留章节、流程和细节。",
+    "note": "完整街区关卡输出稿，保留四条关系路线、中央汇流、分隔者与失败恢复机制。",
+    "download": null
+  },
+  {
+    "slug": "wedding-blessing",
+    "title": "教堂婚礼关卡：全镇的祝福",
+    "kind": "输出文档",
+    "topics": [
+      "butterfly"
+    ],
+    "file": "documents/wedding-blessing.md",
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "description": "按原生成文档完整收录，保留章节、流程和细节。",
+    "note": "婚礼成功完成。此文档修订了早期“不存在的婚礼”等提案。",
+    "download": null
+  },
+  {
+    "slug": "wedding-design-notes",
+    "title": "婚礼关卡功能与设计注意事项",
+    "kind": "输出文档",
+    "topics": [
+      "butterfly",
+      "production"
+    ],
+    "file": "documents/wedding-design-notes.md",
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "description": "完整补充文档：关卡功能、设计注意事项、Raid 机制转译、精英选择及单人流程。",
+    "note": "与“全镇的祝福”主文档配套阅读。",
+    "download": null
+  },
+  {
+    "slug": "wedding-visual",
+    "title": "婚礼关卡视觉设计定调",
+    "kind": "输出文档",
+    "topics": [
+      "butterfly",
+      "art"
+    ],
+    "file": "documents/wedding-visual.md",
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "description": "按原生成文档完整收录，保留章节、流程和细节。",
+    "note": "完整历史输出。文内复杂徽章方案已被后续用户修订：统一六边形、融入 Maya 元素；Seating 只用一把椅子，Blessing 不出现新人。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a6ef95a",
+    "title": "冰块镇设计思路 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "ice"
+    ],
+    "file": "documents/discussion-6a6ef95a.md",
+    "sourceId": "6a6ef95a-7358-83ea-a4f6-e97f08d17677",
+    "sourceUrl": "https://chatgpt.com/c/6a6ef95a-7358-83ea-a4f6-e97f08d17677",
+    "description": "收录 5 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a6b1112",
+    "title": "游戏设计正交设计解析 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "abilities",
+      "butterfly"
+    ],
+    "file": "documents/discussion-6a6b1112.md",
+    "sourceId": "6a6b1112-f714-83ea-b417-eaca9345facd",
+    "sourceUrl": "https://chatgpt.com/c/6a6b1112-f714-83ea-b417-eaca9345facd",
+    "description": "收录 5 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a6a205c",
+    "title": "酒吧长谈解谜设计 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "bar"
+    ],
+    "file": "documents/discussion-6a6a205c.md",
+    "sourceId": "6a6a205c-2620-83ea-86df-81464cce448d",
+    "sourceUrl": "https://chatgpt.com/c/6a6a205c-2620-83ea-86df-81464cce448d",
+    "description": "收录 1 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a6833c4",
+    "title": "蝴蝶镇最终Boss设计 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "butterfly",
+      "art"
+    ],
+    "file": "documents/discussion-6a6833c4.md",
+    "sourceId": "6a6833c4-6080-83ea-8968-d51c5b250221",
+    "sourceUrl": "https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221",
+    "description": "收录 12 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a58378d",
+    "title": "项目概设 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "world",
+      "motifs",
+      "abilities"
+    ],
+    "file": "documents/discussion-6a58378d.md",
+    "sourceId": "6a58378d-2f30-83ea-8818-b4eb7161fbff",
+    "sourceUrl": "https://chatgpt.com/c/6a58378d-2f30-83ea-8818-b4eb7161fbff",
+    "description": "收录 5 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a698b41",
+    "title": "游戏设计参考分析 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "art",
+      "production"
+    ],
+    "file": "documents/discussion-6a698b41.md",
+    "sourceId": "6a698b41-c780-83ea-886f-d781ae3ef587",
+    "sourceUrl": "https://chatgpt.com/c/6a698b41-c780-83ea-886f-d781ae3ef587",
+    "description": "收录 5 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a6969b8",
+    "title": "Pan-Latin色彩解析 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "art"
+    ],
+    "file": "documents/discussion-6a6969b8.md",
+    "sourceId": "6a6969b8-fea4-83ea-b00c-7b4c6d8733f6",
+    "sourceUrl": "https://chatgpt.com/c/6a6969b8-fea4-83ea-b00c-7b4c6d8733f6",
+    "description": "收录 1 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a68a4c2",
+    "title": "Vertical Slice 生产流程 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "production"
+    ],
+    "file": "documents/discussion-6a68a4c2.md",
+    "sourceId": "6a68a4c2-d110-83ea-bdbf-5d0b64b02859",
+    "sourceUrl": "https://chatgpt.com/c/6a68a4c2-d110-83ea-bdbf-5d0b64b02859",
+    "description": "收录 1 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a583fc6",
+    "title": "魔幻现实主义美术风格 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "art",
+      "butterfly"
+    ],
+    "file": "documents/discussion-6a583fc6.md",
+    "sourceId": "6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "sourceUrl": "https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b",
+    "description": "收录 5 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a572abe",
+    "title": "Brainstorm · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "world",
+      "motifs"
+    ],
+    "file": "documents/discussion-6a572abe.md",
+    "sourceId": "6a572abe-5388-83ea-98b1-aa6ecaea6fa9",
+    "sourceUrl": "https://chatgpt.com/c/6a572abe-5388-83ea-98b1-aa6ecaea6fa9",
+    "description": "收录 5 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a66bae2",
+    "title": "信件的意象解析 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "letters",
+      "motifs"
+    ],
+    "file": "documents/discussion-6a66bae2.md",
+    "sourceId": "6a66bae2-4a40-83ea-b7f7-ea852c42db0c",
+    "sourceUrl": "https://chatgpt.com/c/6a66bae2-4a40-83ea-b7f7-ea852c42db0c",
+    "description": "收录 4 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a588a44",
+    "title": "分支 · UE5.8 蝴蝶镇 Vertical Slice · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "narrative"
+    ],
+    "file": "documents/discussion-6a588a44.md",
+    "sourceId": "6a588a44-bce0-83ea-bdb6-7c971fd7dd76",
+    "sourceUrl": "https://chatgpt.com/c/6a588a44-bce0-83ea-bdb6-7c971fd7dd76",
+    "description": "收录 4 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a584bb6",
+    "title": "魔幻现实主义美术风格 - 颜色 · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "art"
+    ],
+    "file": "documents/discussion-6a584bb6.md",
+    "sourceId": "6a584bb6-6268-83ea-89e8-cf22eb25f366",
+    "sourceUrl": "https://chatgpt.com/c/6a584bb6-6268-83ea-89e8-cf22eb25f366",
+    "description": "收录 5 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  },
+  {
+    "slug": "discussion-6a585a68",
+    "title": "UE5.8 蝴蝶镇 Vertical Slice · 讨论全文",
+    "kind": "完整讨论",
+    "topics": [
+      "narrative",
+      "abilities",
+      "production"
+    ],
+    "file": "documents/discussion-6a585a68.md",
+    "sourceId": "6a585a68-6040-83ea-b813-b9ebdea7a7c7",
+    "sourceUrl": "https://chatgpt.com/c/6a585a68-6040-83ea-b813-b9ebdea7a7c7",
+    "description": "收录 1 轮讨论。保留全部可取得正文、表格、实例与后续修正。",
+    "note": "历史方案按原语境保留；页面补录中缺少原始时间的轮次不推定日期或最终优先级。",
+    "download": null
+  }
+]

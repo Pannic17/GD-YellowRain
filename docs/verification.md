@@ -21,3 +21,17 @@
 - Pages uses the `gh-pages` branch root and serves `https://pannic17.github.io/GD-YellowRain/`.
 - The live homepage returned HTTP 200. The license route rendered the complete notice; the archive loaded all 14 available conversations, and searching for `Bloom` returned five matching discussions.
 - The browser console returned no errors or warnings in the checked live interactions.
+
+
+## 2026-12-07 完整文档扩充验证
+
+- 输出文档 7 份，相关讨论全文 14 篇；共 59 轮、111 条消息，约 28.2 万字符。
+- 两份 Word 逐段逐单元格核对：242 个非空正文段落、557 个非空表格单元格、30 张表均完整保留；原始下载文件字节一致。见 `source-documents/provenance.json`。
+- 全部 21 篇正文与发布副本一致；完整文集包含全部正文；所有归档消息存在于对应讨论全文中。曾受接口限制的长回复已补齐，当前截断标记为零。
+- 浏览器实测核心系统文档 33 个标题、20 张表，文末第 23 章完整。总稿 36 个标题、10 张表及结语完整。
+- 全文检索 `Command Override`，筛选“输出文档”，正确返回核心交互系统；单篇 `Thread` 高亮 55 处；目录可定位正文。
+- 390 × 844 移动端检查总稿长文；正常换行、菜单收起、表格局部滚动。测试后已恢复默认视口。
+- 蝴蝶镇专题直接展开 10 篇相关正文、39 张表，DOM 文本超过 10 万字符，无加载错误。
+- 严格 TypeScript 检查和生产构建通过。后续文档链接解析修正后再次执行最终构建。
+
+本次验证替代前文中“只有 52 轮”和“附件正文未返回”的旧收录状态；历史测试记录保留。

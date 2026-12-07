@@ -1,0 +1,25 @@
+{
+  "verifiedWordDocuments": [
+    {
+      "file": "Yellow_Rain_Butterfly_Town_Core_Interaction_System.docx",
+      "document": "core-interaction",
+      "sha256": "a8d11dfc65857c45a26b62ac14da33da27662607a700a71a1ef56c10ec3668eb",
+      "matchedParagraphs": 111,
+      "matchedTableCells": 343,
+      "tables": 20
+    },
+    {
+      "file": "Yellow_Rain_蝴蝶镇完整设计文档.docx",
+      "document": "butterfly-town-gdd",
+      "sha256": "a09728fd8c9ce404ed2ef7c935455bda19e954a283a1f2371681a00b4dede216",
+      "matchedParagraphs": 131,
+      "matchedTableCells": 214,
+      "tables": 10
+    }
+  ],
+  "verifiedDocumentBodies": 21,
+  "conversations": 14,
+  "turns": 59,
+  "messages": 111,
+  "remainingTruncatedMessages": 0
+}
