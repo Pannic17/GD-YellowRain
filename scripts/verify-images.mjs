@@ -1,0 +1,16 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+const entries = JSON.parse(await readFile(new URL('../source-documents/image-provenance.json', import.meta.url), 'utf8'));
+const signatures = new Set();
+for (const image of entries) {
+  if (!/^images\/originals\/[a-z0-9-]+\.png$/.test(image.file)) throw new Error(`Invalid image path: ${image.file}`);
+  const bytes = await readFile(new URL(`../public/${image.file}`, import.meta.url));
+  const digest = createHash('sha256').update(bytes).digest('hex');
+  if (bytes.subarray(0,8).toString('hex') !== '89504e470d0a1a0a' || bytes.readUInt32BE(16) !== image.width || bytes.readUInt32BE(20) !== image.height || bytes.length !== image.bytes || digest !== image.sha256) throw new Error(`Image integrity check failed: ${image.id}`);
+  if (signatures.has(digest)) throw new Error(`Duplicate image: ${image.id}`);
+  signatures.add(digest);
+}
+await mkdir(new URL('../public/images/',import.meta.url),{recursive:true});
+await writeFile(new URL('../src/image-index.json',import.meta.url),JSON.stringify(entries,null,2)+'\n');
+await writeFile(new URL('../public/images/manifest.json',import.meta.url),JSON.stringify(entries,null,2)+'\n');
+console.log(`Verified ${entries.length} distinct original PNG files, dimensions and SHA-256 hashes.`);

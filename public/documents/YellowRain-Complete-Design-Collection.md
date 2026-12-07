@@ -29530,3 +29530,122 @@ Common UI 或标准 UMG
 4. **Swarm System：黄色蝴蝶与灰蛾的数量、迁移和转化**
 
 其余系统都应该服务于这四个核心，而不是各自扩张成独立的大型技术工程。
+
+
+
+
+---
+
+# 原聊天生成图稿
+
+> 原始概念参考，非游戏实机。后续用户修订优先，历史方案保留演进语境。
+
+## 蝴蝶镇河流两岸布局 · 修订版
+
+版本：后续修订
+
+广场与教堂落在一侧陆地，火车站、邮局和庄园位于另一侧。保留原图中的地图、建筑索引和自然蝴蝶形态研究。
+
+![蝴蝶镇河流两岸布局 · 修订版](https://pannic17.github.io/GD-YellowRain/images/originals/town-layout-revised.png)
+
+来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
+
+## 婚礼六符号 · 六边形与 Maya 元素
+
+版本：后续修订
+
+对应后续用户修订：统一六边形轮廓，融入 Maya 元素；Seating 简化为一把椅子，Blessing 不放入新人。图中图形保留原生成结果。
+
+![婚礼六符号 · 六边形与 Maya 元素](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-symbols-hexagon.png)
+
+来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
+
+## 蝴蝶镇城市布局 · 初版
+
+版本：历史方案
+
+同组建筑参考的初版城市图。用户随后指出广场和教堂与河流的关系不合理，并要求两岸重新布局；阅读时以修订版与后续文字要求为准。
+
+![蝴蝶镇城市布局 · 初版](https://pannic17.github.io/GD-YellowRain/images/originals/town-layout-initial.png)
+
+来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
+
+## Zócalo / Mayor 广场
+
+版本：参考稿
+
+传统拉美城镇广场的建筑、生活尺度与装饰参考。属于原聊天生成的六图建筑组。
+
+![Zócalo / Mayor 广场](https://pannic17.github.io/GD-YellowRain/images/originals/zocalo-square.png)
+
+来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
+
+## 教堂建筑参考
+
+版本：参考稿
+
+教堂立面、宗教空间及传统城镇建筑语言参考；用于对照婚礼文档的空间与视觉描述。
+
+![教堂建筑参考](https://pannic17.github.io/GD-YellowRain/images/originals/town-church.png)
+
+来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
+
+## 火车站建筑参考
+
+版本：参考稿
+
+地方建筑底色与少量现代主义、Art Deco 细节的关系参考。
+
+![火车站建筑参考](https://pannic17.github.io/GD-YellowRain/images/originals/railway-station.png)
+
+来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
+
+## 破败庄园建筑参考
+
+版本：参考稿
+
+庄园体量、残损立面、植被与记忆空间的视觉参考；关联庄园最终战设计。
+
+![破败庄园建筑参考](https://pannic17.github.io/GD-YellowRain/images/originals/ruined-manor.png)
+
+来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
+
+## 庄园花园与蝴蝶几何
+
+版本：参考稿
+
+花园路径、喷泉、植被、宗教物件与蝴蝶状几何的空间参考。
+
+![庄园花园与蝴蝶几何](https://pannic17.github.io/GD-YellowRain/images/originals/manor-garden.png)
+
+来源：https://chatgpt.com/c/6a583fc6-c9a4-83ea-bd43-aa777d1a6e5b
+
+## 灰蛾婚纱与祝福转化 · 概念板
+
+版本：参考稿
+
+婚纱随仪式推进转化的原始视觉定调，包含新人服装、材质、色彩和灰蛾 / 黄蝶关系。
+
+![灰蛾婚纱与祝福转化 · 概念板](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-moth-veil.png)
+
+来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
+
+## 婚礼六符号 · 纹章初版
+
+版本：历史方案
+
+早期繁复纹章方向。用户随后要求简洁、可辨识的 modern art 风格，此图仅保留设计演进记录。
+
+![婚礼六符号 · 纹章初版](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-symbols-ornate.png)
+
+来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
+
+## 婚礼六符号 · 现代图形探索
+
+版本：历史方案
+
+简化图形的中间版本。用户随后要求统一六边形轮廓，并继续修改 Seating 与 Blessing；后续修订见六边形版本。
+
+![婚礼六符号 · 现代图形探索](https://pannic17.github.io/GD-YellowRain/images/originals/wedding-symbols-modern.png)
+
+来源：https://chatgpt.com/c/6a6833c4-6080-83ea-8968-d51c5b250221
