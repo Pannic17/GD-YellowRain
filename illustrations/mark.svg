@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 48" fill="#f1bc52">
+  <g id="wing">
+    <path d="M29 25C26 11 9 3 2 2 1 10 3 22 13 24c-6 3-5 10-1 14 3 4 6 3 7 6 3-2 9-8 10-19Z"/>
+    <g fill="none" stroke="#503b1d" stroke-width="1.15" opacity=".8">
+      <path d="M29 27Q18 17 4 5M28 26Q21 23 12 24M27 28Q20 30 14 38M27 27Q10 26 5 12M27 26Q25 18 17 12M18 30l-7-2"/>
+    </g>
+    <path fill="none" stroke="#f1bc52" stroke-width="1.3" stroke-linecap="round" d="M30 21Q28 12 24 10"/>
+  </g>
+  <use href="#wing" transform="translate(60 0) scale(-1 1)"/>
+  <path d="M30 40q-4-22 0-22t0 22"/>
+</svg>
