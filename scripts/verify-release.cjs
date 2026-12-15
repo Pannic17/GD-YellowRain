@@ -35,8 +35,8 @@ async function verify(page, base) {
   await ready(goals);
   assert(await find('.task-status').count() > 0);
   await find(goals).first().click();
-  await ready('.document-prose');
-  assert.match(await find('.document-prose').innerText(), /单一关卡/);
+  await ready('.documents-page .document-prose');
+  assert.match(await find('.documents-page .document-prose').innerText(), /单一关卡/);
   await download('.document-actions a[download][href$="/slice-goals.md"]', 'docs/Vertical Slice 阶段与目标.md');
 
   await find('.breadcrumb a').last().click();
@@ -63,7 +63,7 @@ async function verify(page, base) {
   const target = await related.getAttribute('href');
   assert(target?.startsWith('#/documents/'));
   await related.click();
-  await ready('.document-prose');
+  await ready('.documents-page .document-prose');
   assert.equal(new URL(page.url()).hash, target);
 
   await find('footer.footer a[href="#/license"]').click();
