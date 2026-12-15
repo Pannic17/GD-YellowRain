@@ -1,3 +1,7 @@
 * text=auto eol=lf
 *.md whitespace=-blank-at-eol
 *.ps1 text eol=crlf
+# Preserve Markdown source bytes and their published copies.
+docs/*.md whitespace=-blank-at-eol,-blank-at-eof
+source-documents/*.md whitespace=-blank-at-eol,-blank-at-eof
+public/documents/*.md whitespace=-blank-at-eol,-blank-at-eof

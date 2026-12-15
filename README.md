@@ -2,6 +2,42 @@
 
 Vite + TypeScript + Vue 3 + Vue Router 的设计文档网站。以完整输出文档为主线，覆盖概设、意象、美术、能力生态、蝴蝶镇、冰块镇、信件镇、酒吧、叙事程序框架和生产流程；保留 14 条设计讨论的完整已取得正文。
 
+## 阅读与检索
+
+2026-12-15 第三阶段支持将文档、专题目录、命中位置或聊天轮次保存在当前网址。浏览器后退和详情页的返回链接会恢复检索列表。查询与筛选保存在地址的 Hash 部分，复制链接也会带上这些内容。旧的 `?section=` 段落链接仍可使用。
+
+- 用专题查找框检索该专题全部正文。按 Enter 或 Shift + Enter 跳转，也可用上、下按钮。未能载入的文档单独提示并可重试。
+- 按 Tab 进入目录。窄屏用 Enter 展开菜单，用 Esc 收起。图片预览支持左右键，Esc 关闭后焦点回到原图卡。长表格获得焦点后可用左右键横向滚动。
+- 站内检索和 JSON 导出在浏览器本地完成。文档里的有效原稿下载映射到本站，找不到的附件保留文字提示。
+- 构建后可用 `python scripts/verify-document-sources.py` 校验原件、图稿索引、下载与文集。在已提供 Playwright 和 Chrome 的开发环境，另可运行 `node scripts/verify-reading.cjs`。脚本在本机临时启动 Vite 预览，结束后关闭。浏览器测试环境不参与站点构建。
+
+## 制作与设计导航
+
+2026-12-15 第二阶段增加以下入口。网站任务进度见 [Website-Roadmap.md](Website-Roadmap.md)，游戏制作状态只取自 [ROADMAP.md](ROADMAP.md)。
+
+| 路由 | 用途 |
+| --- | --- |
+| `#/design/production` | 首关候选、阶段目标和制作路线图 |
+| `#/roadmap?task=VS-12` | 按稳定编号定位任务，按阶段查阅验收条件。制作计划独立于设计稿计数 |
+| `#/design/butterfly` | 玫瑰园到尾声的五段原文、图稿与对照稿 |
+| `#/design/abilities` | 选择庭院或拱门，演示库存变化。可查六项能力原文，重置后重新试验 |
+| `#/design/ice` | 冰与环境磁场的职责及修订来源 |
+
+`npm run content` 从根目录生成路线图索引和原文下载。维护任务时保留编号、日期、建议段落与状态标记。运行 `npm run build` 会一并更新。参考文件与设计稿分别处理，网站路线图和来源说明按文件下载，项目规则链接指向源码仓库。网页演示只用示意值。
+
+## 当前收录
+
+2026-12-15 完成[网站第一阶段](Website-Roadmap.md)。11 份输出文档和 14 篇讨论全文共 312,672 个字符，包含不同版本及讨论中的重复引用。进入 `#/documents` 查看前四篇项目资料，或在专题中直接阅读。原始文件与版本差异见[内容来源](docs/CONTENT_SOURCES.md)。
+
+| 新增资料 | 站内地址 |
+| --- | --- |
+| Vertical Slice 阶段与目标 | `#/documents/slice-goals` |
+| 项目概设 · 区域修订稿 | `#/documents/project-concept` |
+| 蝴蝶镇核心交互系统设计文档 · 项目稿 | `#/documents/butterfly-core` |
+| 蝴蝶镇概念设计 · 图文合稿 | `#/documents/butterfly-concept` |
+
+生产构建后运行 `python scripts/verify-document-sources.py`，用 Python 3 标准库核对原件、压缩包内正文和附件、发布副本、索引、文集与下载。该校验不会修改文件。
+
 ## 本机运行
 
 需要 Node.js 22.12+。
@@ -32,21 +68,19 @@ npm.cmd run preview
 
 仓库：<https://github.com/Pannic17/GD-YellowRain>。
 
-`main` 保存源代码，`gh-pages` 保存静态构建产物，Pages 发布来源设为 `gh-pages` 根目录。已上线网址：<https://pannic17.github.io/GD-YellowRain/>。2026-12-07 已验证首页、版权页、聊天档案和线上搜索。
+[线上站点](https://pannic17.github.io/GD-YellowRain/) 由 [GitHub Actions](https://github.com/Pannic17/GD-YellowRain/actions/workflows/validate.yml) 自动部署。2026-12-15 起，推送或合并到 `main` 即触发[发布工作流](.github/workflows/validate.yml)。本地保存、未推送的提交和其他分支不触发线上更新。
 
-在项目目录执行：
+1. 在 `main` 提交本次需要发布的内容，执行 `git push origin main`。旧入口 `.\publish-pages.ps1` 只在工作区干净且远端正确时推送已提交的 `main`。
+2. 工作流使用锁文件安装依赖，生成文档与许可，校验图稿、类型、原件和构建产物。只有检查通过才会将 `dist/` 部署到 `github-pages` 环境。失败时保留上次成功版本。
+3. 对照 [线上版本](https://pannic17.github.io/GD-YellowRain/revision.txt) 与本次提交 SHA，复查正文、图稿、下载和[版权页](https://pannic17.github.io/GD-YellowRain/#/license)。如需重跑，在 Actions 中选择 `main` 手动执行。需要回退时用新的还原提交触发部署。
 
-```powershell
-.\publish-pages.ps1
-```
-
-脚本先构建，再通过独立临时检出更新 `gh-pages`。首次运行可以创建该分支；后续使用普通提交推送，不强推、不切换源码工作区。源码变更另行提交到 `main`。GitHub Pages 是否上线需查看部署状态和实际网址，脚本推送成功本身不代表部署成功。手动校验工作流保存在 `.github/workflows/validate.yml`。
+Pages 来源应保持为 GitHub Actions。`gh-pages` 只保留历史记录，不再向该分支写入构建结果。部署使用工作流临时权限，无需在仓库中保存个人令牌。
 
 本项目没有匹配的 AI-GitSync 配置；当前按用户指定的独立远端直接管理，可在需要时另行纳入沙箱同步。
 
 ## 内容维护
 
-- `source-documents/`：7 份完整输出文档、14 篇讨论全文、2 份原始 Word、来源清单及核对记录。
+- `source-documents/`：11 份输出文档、14 篇讨论全文、2 份原始 Word、来源清单及核对记录。新增的三份 Markdown 和原始 ZIP 保存在 `docs/`，构建时校验来源。
 - `src/content.ts`：10 个设计专题的元数据及来源关联。
 - `public/archive.json`：接口与原聊天页面合并去重的 14 条讨论，59 个轮次、111 条文本消息。
 - `scripts/generate-content.mjs`：生成文档发布副本、索引、哈希及完整文集。
@@ -70,7 +104,7 @@ Bloom 采用软排斥节点设定，Snap 始终保留基础版本，六能力细
 
 ## 完整设计文档
 
-2026-12-07 按用户要求，改为输出文档优先的完整阅读站点。现有 7 份输出文档、14 篇讨论全文，约 28.2 万字符；10 个专题页直接展开相关正文。两份原始 Word、全部 30 张表、242 个正文段落和 557 个表格单元格均已核对。支持全文检索、目录、关键词高亮、Markdown / Word 下载和整本文集下载。
+2026-12-07 按用户要求，改为输出文档优先的完整阅读站点。当时收录 7 份输出文档、14 篇讨论全文，约 28.2 万字符；10 个专题页直接展开相关正文。两份原始 Word、全部 30 张表、242 个正文段落和 557 个表格单元格均已核对。支持全文检索、目录、关键词高亮、Markdown / Word 下载和整本文集下载。
 
 内容来源、修订规则和范围说明见 [docs/CONTENT_SOURCES.md](docs/CONTENT_SOURCES.md)。修改 `source-documents` 后运行 `npm run content`；正常构建会自动生成内容。
 

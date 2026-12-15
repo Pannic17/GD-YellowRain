@@ -4,6 +4,14 @@ const entries = JSON.parse(await readFile(new URL('../source-documents/image-pro
 const expectedFiles = new Set(entries.map(image => image.file.split('/').at(-1)));
 const publishedFiles = await readdir(new URL('../public/images/originals/',import.meta.url));
 if (publishedFiles.length !== expectedFiles.size || publishedFiles.some(file => !expectedFiles.has(file))) throw new Error('Public image files do not match the active artwork manifest.');
+const retired = ['town-layout-initial', 'wedding-symbols-ornate', 'wedding-symbols-modern'];
+const references = JSON.stringify(entries) + await readFile(new URL('../public/documents/YellowRain-Complete-Design-Collection.md', import.meta.url), 'utf8');
+for (const id of retired) {
+  if (references.includes(id)) throw new Error(`Retired artwork: ${id}`);
+}
+for (const id of ['town-layout-revised', 'wedding-symbols-hexagon']) {
+  if (!entries.some(image => image.id === id && image.status === '后续修订')) throw new Error(`Missing current revision: ${id}`);
+}
 const signatures = new Set();
 for (const image of entries) {
   if (!/^images\/originals\/[a-z0-9-]+\.png$/.test(image.file)) throw new Error(`Invalid image path: ${image.file}`);

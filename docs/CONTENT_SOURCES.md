@@ -2,7 +2,22 @@
 
 用户于 2026-12-07 明确要求：此前聊天内容丰富，网站必须完整收录，尤其以输出文档为准。完整文档是正文主线，简要导读不能替代原文。
 
-## 输出文档
+## 2026-12-15 · 本地项目资料
+
+本次收录日期只表示归档时间。以下四篇各有独立原文，与下方原有七份输出文档共同组成 11 份输出文档。合并 14 篇讨论后共 25 篇。历史讨论内容、原稿编号及下载地址不变。
+
+| 来源与正文 | 对照与适用范围 | 保留的差异 |
+| --- | --- | --- |
+| [阶段与目标](Vertical%20Slice%20阶段与目标.md) · [正文](../source-documents/slice-goals.md) | [生产讨论](../source-documents/discussion-6a68a4c2.md)与[游戏路线图](../ROADMAP.md) | 独立文件补明粘土风格、拉美风格、魔幻现实主义、探索解谜和第一人称。保留单关目标、四阶段、分工与非重点 |
+| [项目概设](项目概设.md) · [正文](../source-documents/project-concept.md) | [归档概设](../source-documents/project-brief.md)，用于世界定位、首尾和关卡设计回查 | 归档稿单列 Name 和终战。项目稿调整镇名、文学引文与章节结构，第九节划去了四个区域的独立方案，第八节仍保留对应设想 |
+| [核心交互](蝴蝶镇%20核心交互系统设计文档.md) · [正文](../source-documents/butterfly-core.md) | [Word 转录](../source-documents/core-interaction.md)，用于关卡与群体原型 | 标题、扉页、节号、示例编号和结语有差异。20 张表中，唯一内容差异为第 5 节 Echo 的空间残留从“信息永久保留”变为“无”。第 11 节仍说明已揭露信息永久保留。网页目录补齐节号，Markdown 保留原貌 |
+| [概念设计 ZIP](蝴蝶镇%20概念设计.zip) · [正文](../source-documents/butterfly-concept.md) | [总稿](../source-documents/butterfly-town-gdd.md)、[平房街区](../source-documents/separated-quarter.md)、[婚礼](../source-documents/wedding-blessing.md) | 保留合稿自己的街道、婚礼、庄园和尾声版本。婚礼“X轮”、终战“重复”空栏与尾声划去对白均原样保留。三轮方案和错序记忆机制在对照稿中查阅 |
+
+维护时以 `docs/` 原始文件和 ZIP 内的 `蝴蝶镇 概念设计.md` 为输入，将完整字节保存到 `source-documents/<slug>.md`。在 [manifest.json](../source-documents/manifest.json) 的 `local` 字段记录来源路径、原件与正文 SHA-256、包内路径和附件指纹。`related` 指向对照稿，不为本地文件生成聊天 ID 或时间。实质修订另保留版本，纯格式变化关联同一入口。
+
+构建校验原件与正文的哈希，生成完整 Markdown、原始 ZIP、游戏路线图下载、索引和文集。图文合稿的在线正文及文集复用[两张现有图稿](IMAGE_SOURCES.md)，原始 ZIP 内的文件和路径保持不变。离线连图阅读请下载 ZIP。完整文集只将两处相对图址转换为原图网址。运行 `python scripts/verify-document-sources.py` 复查实际归档内容。
+
+## 2026-12-07 · 原有输出文档
 
 | 文档 | 来源 | 收录形式 |
 | --- | --- | --- |

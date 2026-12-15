@@ -1,0 +1,112 @@
+/* Reading routes and the production guide */
+.town-plate{margin:0;padding:0;gap:12px}
+.town-plate img{display:block;width:100%;height:auto}
+.town-plate figcaption,.current-plan,.plan-tools,.plan-index,.demo-options,.resource-demo header,.node-title,.node-flags{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.town-plate figcaption{font-size:11px;color:#655d48}
+.hero-copy .hero-description{max-width:29em;font-size:14px;line-height:1.95;color:#556559}
+.hero-copy .text-link,.hero-copy .button{font-size:13px}
+.hero-actions{flex-wrap:wrap}
+.current-plan{border-block:1px solid #c8cdbd;padding:18px 4px;font-size:13px}
+.current-plan strong{margin-right:auto;font:20px/1.6 Georgia,"SimSun",serif}
+.current-plan>span:first-child,.plan-index a,.demo-options button,.plan-tools>a:not(.button),.town-guide p a,.town-guide article>a:last-child,.revision-notes a{color:#775921}
+.current-plan:hover,.plan-index a:hover{background:#ece8d8}
+.production-lead{margin:30px 0;display:flex;justify-content:space-between;gap:25px;align-items:center;background:var(--pine);padding:34px;color:var(--paper)}
+.production-lead>div:last-child{display:grid;text-align:center;gap:16px;font-size:12px;flex-shrink:0}
+.production-lead h2,.resource-demo h2,.town-guide h2{font:clamp(23px,2.4vw,32px)/1.5 Georgia,"SimSun",serif;margin:8px 0}
+.production-lead p{margin:0;max-width:38em}
+.production-lead .eyebrow{color:#dfc477}
+.plan-tools,.plan-index{justify-content:flex-start;flex-wrap:wrap;margin-top:24px;font-size:13px}
+.plan-tools select{background:transparent;border:1px solid #b6baa8;color:var(--pine);padding:12px;max-width:100%;width:280px}
+.plan-index{margin:16px 0 32px;gap:8px 15px}
+.plan-index a{padding:9px 0;border-bottom:1px solid #b9b494}
+.plan .document-prose h2{margin:32px 0 20px}
+.plan .document-prose li{margin-bottom:12px}
+.plan .document-prose td:first-child{min-width:150px}
+.task-status{display:inline-block;color:#775921;font-size:12px;padding:1px 8px;background:#ece5cc;margin-right:5px;line-height:1.9}
+.plan li:has(.reading-target),.plan tr:has(.reading-target) td,.document-prose .reading-target{background:#f1e6bc}
+.reading-target:focus{outline:2px solid #af8d43;outline-offset:3px}
+.reading-return{position:fixed;bottom:20px;right:22px;color:#fff;background:var(--pine);padding:13px 20px;font-size:13px;z-index:12;box-shadow:0 3px 17px #1d34272b}
+.town-guide,.revision-notes,.resource-demo{margin:32px 0}
+.town-guide nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.town-guide article{display:flex;flex-direction:column;gap:12px;font-size:12px}
+.town-guide article>a:first-child{position:relative}
+.town-guide img{width:100%;height:auto;display:block;aspect-ratio:4/3}
+.town-guide article a:first-child small{display:block;color:#57644c;line-height:1.5;margin-top:7px}
+.town-guide article>a:last-child{margin-top:auto;padding:10px 0;border-top:1px solid #d2d2bd}
+.stop-name{font:20px/1.5 Georgia,"SimSun",serif}
+.stop-name span{color:#99742c;font:italic 16px Georgia,serif}
+.stop-name small{display:block;font:13px/1.7 "Microsoft YaHei",sans-serif;margin-top:6px}
+.town-guide a:hover,.revision-notes a:hover,.ability-list a:hover,.demo-options button:hover{text-decoration:underline;text-underline-offset:4px}
+.revision-notes h2{font-size:17px;margin:0 0 12px}
+.revision-notes>div{display:grid;grid-template-columns:76px minmax(0,1fr) minmax(125px,auto);gap:10px;border-top:1px solid var(--line);padding:12px 0;font-size:13px;line-height:1.85}
+.revision-notes strong{color:#356045}
+.revision-notes strong.historical{color:#85533e}
+.revision-notes a{text-align:right}
+.resource-demo{padding:26px 30px;background:#ebeadd;border:1px solid #d8d9c9}
+.resource-demo header button{white-space:nowrap;color:var(--pine);border-bottom:1px solid #899480;padding:7px 0;font-size:13px}
+.resource-demo .eyebrow{margin:0}
+.resource-demo>p{font-size:13px}
+.bloom-field{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:68px;background:#213e35;color:#f7f4e8;padding:22px}
+.bloom-node{min-width:0;text-align:left;border:1px solid #738678;padding:15px;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.bloom-node[aria-pressed=true]{background:#344e3e;border-color:#e7cd82}
+.node-title,.node-flags{width:100%}
+.node-title{font-size:16px}
+.node-title small,.node-flags,.thread-line{font-size:11px;color:#e4e4d6}
+.node-title b{font:20px Georgia,"SimSun",serif;color:#fae095}
+.butterflies{display:flex;gap:2%;width:100%}
+.butterflies svg{color:#687e70;display:block;width:8.2%}
+.butterflies .filled{color:#f2cd66}
+.thread-line{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;text-align:center;padding:6px 0;border-top:1px dashed #9fae9e}
+.thread-line.connected{border-top:2px solid #efd07d;color:#efd07d}
+.demo-options{flex-wrap:wrap;font-size:12px;margin:12px 0 20px}
+.demo-options span{margin-right:auto}
+.demo-options button{padding:6px 0;border-bottom:1px solid #bca773}
+.ability-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.ability-list>div{display:flex;align-items:center;background:var(--paper);border:1px solid #d2d5c5}
+.ability-list button{flex:1;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;text-align:left;padding:14px;font-size:12px}
+.ability-list button:hover{background:#f5e5b6}
+.ability-list strong{font:20px Georgia,serif}
+.ability-list a{padding:10px;white-space:nowrap;font-size:11px;color:#765c2e}
+#manifest-preview{margin:17px 0 10px}
+.demo-result{background:#f3e6bc;line-height:1.9;font-size:13px;padding:12px 18px;border-left:3px solid #a47c2b}
+.resource-demo details{font-size:12px;line-height:2;margin-top:10px}
+.resource-demo summary{cursor:pointer}
+.resource-demo>small{display:block;margin-top:15px;color:#566653;line-height:1.9}
+@media(max-width:1180px){
+  .town-guide nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ability-list button{display:grid;gap:4px}
+}
+@media(max-width:760px){
+  .production-lead{display:block;padding:23px}
+  .production-lead>div:last-child{margin-top:20px}
+  .town-guide nav,.ability-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .revision-notes>div{grid-template-columns:64px minmax(0,1fr);gap:4px 8px}
+  .revision-notes a{grid-column:2;text-align:left}
+  .resource-demo{padding:16px}
+  .bloom-field{grid-template-columns:1fr;gap:31px;padding:12px}
+  .bloom-node{gap:10px;padding:12px}
+  .thread-line{border-top:0}
+  .thread-line.connected{border:0;color:#efd07d}
+  .ability-list>div{display:block}
+  .ability-list button{width:100%;padding:10px 12px}
+  .ability-list a{display:block;padding:5px 12px 10px}
+  .current-plan{display:grid;grid-template-columns:1fr auto;font-size:12px;gap:6px}
+  .current-plan strong{grid-row:2;grid-column:1/-1}
+  .hero-visual.town-plate{margin-top:0}
+  .hero-copy .hero-description{font-size:13px}
+  .plan-tools select{width:100%}
+  .reading-return{bottom:12px;right:12px}
+}
+@media print{.reading-return,.plan-tools,.plan-index{display:none}}
+
+@media(max-width:650px){
+  .hero-copy h1{font-size:clamp(70px,23vw,96px);margin:23px 0}
+  .plan .document-prose table:has(.task-status) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .plan .document-prose table:has(.task-status) :is(tbody,tr,td){display:block}
+  .plan .document-prose table:has(.task-status) tr{border-top:1px solid #cecbbb;padding:10px 0}
+  .plan .document-prose table:has(.task-status) td{min-width:0;padding:5px 9px;border:none;font-size:13px}
+  .plan .document-prose table:has(.task-status) td:nth-child(2){font-weight:600}
+  .demo-options span{flex-basis:100%}
+  .demo-options{justify-content:flex-start;gap:5px 20px}
+  .plan .breadcrumb{gap:7px}
+}

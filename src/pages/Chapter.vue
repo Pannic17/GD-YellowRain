@@ -1,8 +1,15 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { useRoute } from 'vue-router';
+import ReadingFinder from '../components/ReadingFinder.vue';
+import { readingPoint, useField } from '../reading';
+import TownGuide from '../components/TownGuide.vue';
+import ResourceDemo from '../components/ResourceDemo.vue';
+import RevisionNotes from '../components/RevisionNotes.vue';
+import plan from '../roadmap-index.json';
 import { chapters, sourcesFor } from '../content';
-import { relatedDocuments, assetUrl, lengthLabel } from '../documents';
+import { relatedDocuments, lengthLabel } from '../documents';
+import DocumentLinks from '../components/DocumentLinks.vue';
 import DocumentBody from '../components/DocumentBody.vue';
 import ImageGallery from '../components/ImageGallery.vue';
 import { imagesForTopic } from '../images';
@@ -10,17 +17,28 @@ const route = useRoute();
 const chapter = computed(() => chapters.find(c => c.slug === route.params.slug));
 const reading = computed(() => relatedDocuments(String(route.params.slug)));
 const artwork = computed(() => imagesForTopic(String(route.params.slug)));
-const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'auto' });
+const query = useField('q');
 </script>
 <template>
   <article v-if="chapter" class="chapter-page full-chapter">
     <div class="breadcrumb"><RouterLink to="/">项目档案</RouterLink><span>/</span>{{ chapter.category }}<span class="right">CHAPTER {{ chapter.number }}</span></div>
     <header class="chapter-header"><p class="eyebrow">{{ chapter.en }}</p><h1>{{ chapter.title }}</h1><p>{{ chapter.intro }}</p><div class="chapter-meta"><span>设计专题 {{ chapter.number }}</span><span>{{ reading.length }} 篇完整正文</span><RouterLink to="/documents">完整文档库 ↗</RouterLink></div></header>
-    <blockquote class="chapter-quote"><span>“</span>{{ chapter.quote }}</blockquote>
-    <aside class="document-note"><strong>本专题阅读顺序</strong><p>输出文档在前，相关讨论全文在后。保留所有已取得段落、表格、流程与实例；历史提案须结合后续用户修订阅读。</p><p v-if="chapter.slug === 'butterfly' || chapter.slug === 'art'">后续修订：婚礼成功完成，Grey Veil 是 Grey Wing 的教堂局部显现。六符号统一为融入 Maya 元素的六边形；Seating 只用一把椅子，Blessing 不出现新人。</p><p v-if="chapter.slug === 'abilities'">资源细则以核心交互系统文档为准：Snap 保留基础版本，Thread 增长两端资源，Manifest 清空最近有效非空节点，Echo 可以消耗最后的蝴蝶。</p></aside>
-    <nav class="topic-reading-list" aria-label="本专题完整文档"><a v-for="doc in reading" :key="doc.slug" :href="`#read-${doc.slug}`" @click.prevent="jump(`read-${doc.slug}`)"><span>{{ doc.kind }}</span><strong>{{ doc.title }}</strong><small>{{ lengthLabel(doc.characters) }} ↓</small></a></nav>
+    <section v-if="chapter.slug === 'production'" class="production-lead">
+      <div><p class="eyebrow">首关候选 · {{ plan.date }}</p><h2>{{ plan.recommendation }}</h2>
+        <p>先验证玩家能否在一个关卡里读懂黄蝶与灰蛾的关系，再决定整镇的制作范围。选址尚待确认。</p>
+      </div>
+      <div><RouterLink class="button gold" to="/roadmap">阅读制作路线图 →</RouterLink>
+        <RouterLink to="/documents/slice-goals">查看阶段目标原文 ↗</RouterLink></div>
+    </section>
+    <TownGuide v-else-if="chapter.slug === 'butterfly'"/>
+    <ResourceDemo v-else-if="chapter.slug === 'abilities'"/>
+    <blockquote v-else class="chapter-quote"><span>“</span>{{ chapter.quote }}</blockquote>
+    <RevisionNotes :slug="chapter.slug"/>
+    <aside class="document-note"><strong>本专题阅读顺序</strong><p>输出文档在前，相关讨论全文在后。保留所有已取得段落、表格、流程与实例。历史提案请结合后续修订阅读。</p></aside>
+    <ReadingFinder label="搜索专题全部正文"/>
+    <nav class="topic-reading-list" aria-label="本专题完整文档"><RouterLink replace v-for="doc in reading" :key="doc.slug" :to="readingPoint(route.query, 'read-'+doc.slug)"><span>{{ doc.kind }}</span><strong>{{ doc.title }}</strong><small>{{ lengthLabel(doc.characters) }} ↓</small></RouterLink></nav>
     <details v-if="artwork.length" class="document-artwork artwork-panel"><summary>本专题原始图稿 · {{ artwork.length }} 张（展开查看）</summary><p><RouterLink to="/images">进入完整图稿库 ↗</RouterLink></p><ImageGallery :items="artwork"/></details>
-    <section v-for="doc in reading" :key="doc.slug" :id="`read-${doc.slug}`" class="chapter-document"><header><p class="eyebrow">{{ doc.kind }}</p><h2>{{ doc.title }}</h2><p>{{ doc.description }}</p></header><p v-if="doc.note" class="document-note">{{ doc.note }}</p><div class="document-actions"><RouterLink :to="`/documents/${doc.slug}`">单独阅读 / 关键词高亮 ↗</RouterLink><a :href="assetUrl(doc.file)" download>下载完整正文 ↓</a><a v-if="doc.download" :href="assetUrl(doc.download)" download>原始 Word ↓</a></div><DocumentBody :file="doc.file" :prefix="`topic-${doc.slug}`"/></section>
+    <section v-for="doc in reading" :key="doc.slug" :id="`read-${doc.slug}`" class="chapter-document"><header><p class="eyebrow">{{ doc.kind }}</p><h2>{{ doc.title }}</h2><p>{{ doc.description }}</p></header><DocumentLinks :doc="doc" topic/><DocumentBody :search="query" :file="doc.file" :prefix="`topic-${doc.slug}`"/></section>
     <section class="sources"><p class="eyebrow">TRACE THE IDEA</p><h2>原始讨论与用户修订</h2><RouterLink v-for="source in sourcesFor(chapter)" :key="source.id" :to="`/archive/${source.id}`"><span>↳ {{ source.title }}</span><span>阅读档案 ↗</span></RouterLink></section>
     <div class="next-note"><RouterLink to="/">← 返回总览</RouterLink><RouterLink :to="`/design/${chapters[(chapters.indexOf(chapter) + 1) % chapters.length].slug}`">下一专题 →</RouterLink></div>
   </article>
