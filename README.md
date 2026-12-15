@@ -12,6 +12,7 @@ Vite + TypeScript + Vue 3 + Vue Router 的设计文档网站。以完整输出�
 - 按 Tab 进入目录。窄屏用 Enter 展开菜单，用 Esc 收起。图片预览支持左右键，Esc 关闭后焦点回到原图卡。长表格获得焦点后可用左右键横向滚动。
 - 站内检索和 JSON 导出在浏览器本地完成。文档里的有效原稿下载映射到本站，找不到的附件保留文字提示。
 - 构建后可用 `python scripts/verify-document-sources.py` 校验原件、图稿索引、下载与文集。在已提供 Playwright 和 Chrome 的开发环境，另可运行 `node scripts/verify-reading.cjs`。脚本在本机临时启动 Vite 预览，结束后关闭。浏览器测试环境不参与站点构建。
+- 第四阶段的[发布验收](scripts/verify-release.cjs)同样需要 Playwright 和 Chrome。在项目根目录构建后运行 `node scripts/verify-release.cjs`，核对桌面与窄屏的阅读路径、原件下载和许可显示。部署完成后运行 `node scripts/verify-release.cjs --live`，在公开站点复查并比对 `revision.txt` 和当前提交。两种模式都只读站点，不触发发布。
 
 ## 制作与设计导航
 

@@ -1,4 +1,4 @@
-THIRD-PARTY SOFTWARE NOTICES
+﻿THIRD-PARTY SOFTWARE NOTICES
 
 The proprietary YELLOW RAIN license does not replace the licenses below.
 

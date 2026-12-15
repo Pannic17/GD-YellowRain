@@ -116,3 +116,12 @@
 - WEB-43 首次自定义云端构建因账户账单限制未能启动，随后恢复 `gh-pages` 根目录发布并保留 HTTPS。源码 [628f968](https://github.com/Pannic17/GD-YellowRain/commit/628f9684295be18d282e4f378351fc4058db5acd) 对应发布提交 [b60518c](https://github.com/Pannic17/GD-YellowRain/commit/b60518c7a097196502e20776ba66c39618508711)，[原生 Pages 部署](https://github.com/Pannic17/GD-YellowRain/actions/runs/49460578922)成功。线上 `revision.txt` 与源码 SHA 一致。
 - 在公开子路径重复 WEB-42 的 Chrome 检查，原始 Word 下载、图片、正文、版权页、4,246 字节许可和 17,031 字节第三方许可均通过。以上是该次发布的快照。
 - 后续采用仓库专用 `post-commit` 钩子。每次发布按 `revision.txt` 对照本机提交和 GitHub 原生部署记录，避免验收文档自行触发无限次发布。
+
+## 2026-12-15 · 第四阶段复验与第三方许可编码
+
+在 Chrome 无头模式下启用减少动态效果，分别检查 1366 × 880 和 390 × 844 两个视口。窄屏为浏览器模拟，未覆盖实体手机或其他浏览器。
+
+- WEB-41 重新构建并校验 25 篇文档、8 张 PNG、文集与原件。项目许可与根目录 `LICENSE` 逐字节一致。
+- WEB-42 从首页进入制作专题、路线图和阶段目标，下载 Markdown 原件。检索 `Command Override`，打开高亮位置并下载原始 Word。图稿放大后用 Esc 关闭，焦点回到原图卡，再进入关联正文。两种视口均通过，页面无整页横向溢出。
+- WEB-42 本地预览未声明纯文本字符集，中文环境的 Chrome 把第三方许可按 GBK 解码，导致 © 显示为“漏”。原线上版本 `ed51277` 返回 UTF-8，未复现乱码。修复后，第三方声明带有 3 字节 UTF-8 标记，合计 17,034 字节。两种视口均已核对版权页、项目许可下载、第三方许可的浏览器显示与响应字节。许可条款未改动。
+- WEB-43 可通过[发布验收脚本](../scripts/verify-release.cjs)复查部署。构建后执行 `node scripts/verify-release.cjs` 检查临时预览，Pages 部署完成后执行 `node scripts/verify-release.cjs --live` 验证公开子路径和线上版本。仍须单独核对远端分支与原生部署结果。
