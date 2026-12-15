@@ -23,3 +23,9 @@ export const chapters: Chapter[] = [
 ];
 
 export const sourcesFor = (chapter: Chapter) => conversations.filter(item => chapter.sources.includes(item.title));
+
+export const chapterNames: Record<string, string> = {
+  world: '世界与旅程', motifs: '意象图谱', art: '美术与参考', abilities: '能力与生态',
+  butterfly: '蝴蝶镇与显现', ice: '冰块镇', letters: '信件镇', bar: '酒吧长谈',
+  narrative: '叙事与程序框架', production: '生产与验收'
+};

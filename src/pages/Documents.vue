@@ -4,7 +4,7 @@ import { useRoute } from 'vue-router';
 import { useField, useReturnTo } from '../reading';
 import ReadingFinder from '../components/ReadingFinder.vue';
 import { documents, contentReport, assetUrl, lengthLabel, fetchBody } from '../documents';
-import { chapters } from '../content';
+import { chapters, chapterNames } from '../content';
 import RevisionNotes from '../components/RevisionNotes.vue';
 import DocumentLinks from '../components/DocumentLinks.vue';
 import DocumentBody from '../components/DocumentBody.vue';
@@ -15,7 +15,6 @@ const query = useField('q');
 const kind = useField('kind', '全部');
 const topic = useField('topic', '全部');
 const { back, go } = useReturnTo('/documents', ['q', 'kind', 'topic']);
-const topicNames: Record<string,string> = {world:'世界与旅程',motifs:'意象图谱',art:'美术与参考',abilities:'能力与生态',butterfly:'蝴蝶镇与显现',ice:'冰块镇',letters:'信件镇',bar:'酒吧长谈',narrative:'叙事与程序框架',production:'生产与验收'};
 const canReturn = ref(false);
 watch(() => route.fullPath, () => { canReturn.value = Boolean(window.history.state?.readingReturn); }, { immediate: true });
 const selected = computed(() => documents.find(d => d.slug === route.params.slug));
@@ -66,7 +65,7 @@ function top() { document.getElementById('main')?.scrollIntoView(); }
       <div class="document-stat-row"><strong>{{ contentReport.primaryDocuments }}<span>份输出文档</span></strong><strong>{{ contentReport.totalChats }}<span>篇讨论全文</span></strong><strong>{{ (contentReport.characters / 10000).toFixed(1) }} 万<span>字收录正文</span></strong><strong>{{ contentReport.coreTables }}<span>张核心系统表</span></strong></div>
       <aside class="document-note"><strong>阅读顺序</strong><p>先读《Vertical Slice 阶段与目标》，再看项目概设与蝴蝶镇合稿。标有“项目资料”的版本保留本地原文，可在正文上方对照历史稿。用户后续修订优先于旧稿：Snap 始终保留基础版本；Grey Veil 是 Grey Wing 的教堂局部显现；婚礼成功完成；符号采用统一六边形、简洁现代图形与 Maya 元素，Seating 只用一把椅子，Blessing 不出现新人。</p></aside>
       <div class="document-actions"><RouterLink class="button outline" to="/images">查看 {{ images.length }} 张生成图稿 ↗</RouterLink><a class="button outline" :href="assetUrl('documents/YellowRain-Complete-Design-Collection.md')" download>下载完整设计文集 ↓</a><RouterLink to="/archive">按用户 / 助手追溯聊天 →</RouterLink></div>
-      <div class="archive-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input v-model="query" type="search" aria-label="搜索全部文档正文" placeholder="搜索全部正文中的能力、流程、参数…"></label><select v-model="kind" aria-label="筛选文档类型"><option>全部</option><option>输出文档</option><option>完整讨论</option></select><select v-model="topic" aria-label="筛选文档主题"><option value="全部">全部主题</option><option v-for="chapter in chapters" :key="chapter.slug" :value="chapter.slug">{{ chapter.number }} · {{ topicNames[chapter.slug] }}</option></select></div>
+      <div class="archive-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input v-model="query" type="search" aria-label="搜索全部文档正文" placeholder="搜索全部正文中的能力、流程、参数…"></label><select v-model="kind" aria-label="筛选文档类型"><option>全部</option><option>输出文档</option><option>完整讨论</option></select><select v-model="topic" aria-label="筛选文档主题"><option value="全部">全部主题</option><option v-for="chapter in chapters" :key="chapter.slug" :value="chapter.slug">{{ chapter.number }} · {{ chapterNames[chapter.slug] }}</option></select></div>
       <p v-if="searching" data-reading-pending role="status">正在检索全部正文…</p><p v-if="searchError && query.trim()" role="alert">{{ searchError }} <button @click="loadSearch">重试检索</button></p>
       <template v-for="group in [{title:'输出文档 · 正文与原稿',items:primary},{title:'完整讨论 · 设计的展开与修订',items:discussions}]" :key="group.title"><section v-if="group.items.length" class="document-group"><h2>{{ group.title }}</h2><div class="document-grid"><RouterLink v-for="doc in group.items" :key="doc.slug" :to="{ path: `/documents/${doc.slug}`, query: route.query }" class="document-card"><div class="card-top"><span>{{ doc.local ? "项目资料" : doc.kind }}</span><span>↗</span></div><h3>{{ doc.title }}</h3><p>{{ doc.description }}</p><span class="document-card-meta">{{ lengthLabel(doc.characters) }} · {{ doc.headings }} 个标题<span v-if="doc.tables"> · {{ doc.tables }} 张表</span></span></RouterLink></div></section></template>
       <p v-if="!filtered.length && !searching && !searchError" class="empty-state">没有找到匹配文档。<RouterLink replace to="/documents">清除筛选</RouterLink></p>

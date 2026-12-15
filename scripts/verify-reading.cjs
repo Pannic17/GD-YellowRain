@@ -28,6 +28,40 @@ async function verify(page, base) {
     });
   }
 
+  await open('', '.scene-caption');
+  await page.route('**/images/originals/manor-garden.png', route => route.abort('failed'));
+  await label('下一幅风景').click();
+  await ready('.scene-feedback');
+  await page.waitForFunction(() => document.querySelector('.scene-feedback')?.textContent.includes('重新选择'));
+  assert.match(await find('.scene-paint img').getAttribute('src'), /butterfly-town/);
+  await page.unroute('**/images/originals/manor-garden.png');
+  await label('下一幅风景').click();
+  await ready('.scene-paint img[src*="manor-garden"]');
+  await find('.scene-caption').click();
+  await ready('.scene-dialog[open]');
+  await page.keyboard.press('ArrowRight');
+  await ready('.scene-dialog img[src*="town-church"]');
+  await page.keyboard.press('Escape');
+  await ready('.scene-caption:focus');
+  await find('.chapter-filter button').last().click();
+  await ready('.illustrated-topic[href="#/design/bar"]');
+  await find('.illustrated-topic[href="#/design/ice"]').click();
+  await ready('.chapter-header .art-ice');
+  await label('放大正文').click();
+  await ready('.large-print .document-prose');
+  await label('专注阅读').click();
+  assert(!await find('.sidebar').isVisible());
+  await label('放大正文').click();
+  await page.goBack();
+  await ready('.illustrated-topic[href="#/design/bar"]');
+  assert.equal(await find('.illustrated-topic').count(), 10);
+  await page.keyboard.press('Control+k');
+  await ready('.quick-dialog[open] input:focus');
+  await label('输入搜索关键词').fill('Command Override');
+  await page.keyboard.press('Enter');
+  await ready('.document-card[href*="core-interaction"]');
+  assert.equal(await label('搜索全部文档正文').inputValue(), 'Command Override');
+
   await open('documents', '.document-card');
   await label('筛选文档类型').selectOption('输出文档');
   await label('筛选文档主题').selectOption('butterfly');
@@ -129,6 +163,11 @@ async function verify(page, base) {
   await page.unroute('**/documents/butterfly-core.md');
   await find('.document-loading button').click();
   await ready('.document-prose');
+  await label('放大正文').click();
+  await ready('.large-print .document-prose table');
+  assert.equal(await find('.document-prose').evaluate(el => getComputedStyle(el).fontSize), '18px');
+  await label('放大正文').click();
+
   await page.route('**/archive.json', block);
   await open('archive', '.empty-state[role=alert]');
   await page.unroute('**/archive.json');

@@ -3,6 +3,7 @@ import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 import ReadingFinder from '../components/ReadingFinder.vue';
 import { readingPoint, useField } from '../reading';
+import TopicArt, { featured } from '../components/TopicArt.vue';
 import TownGuide from '../components/TownGuide.vue';
 import ResourceDemo from '../components/ResourceDemo.vue';
 import RevisionNotes from '../components/RevisionNotes.vue';
@@ -22,7 +23,7 @@ const query = useField('q');
 <template>
   <article v-if="chapter" class="chapter-page full-chapter">
     <div class="breadcrumb"><RouterLink to="/">项目档案</RouterLink><span>/</span>{{ chapter.category }}<span class="right">CHAPTER {{ chapter.number }}</span></div>
-    <header class="chapter-header"><p class="eyebrow">{{ chapter.en }}</p><h1>{{ chapter.title }}</h1><p>{{ chapter.intro }}</p><div class="chapter-meta"><span>设计专题 {{ chapter.number }}</span><span>{{ reading.length }} 篇完整正文</span><RouterLink to="/documents">完整文档库 ↗</RouterLink></div></header>
+    <header class="chapter-header" :class="{ illustrated: featured.includes(chapter.slug) || chapter.slug === 'bar' }"><figure v-if="featured.includes(chapter.slug) || chapter.slug === 'bar'"><TopicArt :slug="chapter.slug"/><figcaption>网页概念插画 · 非实机</figcaption></figure><p class="eyebrow">{{ chapter.en }}</p><h1>{{ chapter.title }}</h1><p>{{ chapter.intro }}</p><div class="chapter-meta"><span>设计专题 {{ chapter.number }}</span><span>{{ reading.length }} 篇完整正文</span><RouterLink to="/documents">完整文档库 ↗</RouterLink></div></header>
     <section v-if="chapter.slug === 'production'" class="production-lead">
       <div><p class="eyebrow">首关候选 · {{ plan.date }}</p><h2>{{ plan.recommendation }}</h2>
         <p>先验证玩家能否在一个关卡里读懂黄蝶与灰蛾的关系，再决定整镇的制作范围。选址尚待确认。</p>

@@ -4,6 +4,7 @@ import App from './App.vue';
 import './style.css';
 import './reading.css';
 import './access.css';
+import './journal.css';
 import { focusPoint, showImageRetry } from './reading';
 
 document.addEventListener('error', showImageRetry, true);
