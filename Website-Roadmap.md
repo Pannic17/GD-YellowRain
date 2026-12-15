@@ -2,9 +2,9 @@
 
 更新于 2026-12-15 · 适用范围为设计档案网站 · 游戏制作与试玩验收见 [ROADMAP.md](ROADMAP.md)
 
-**第三阶段已于 2026-12-15 在本地完成。** 章节、匹配位置和聊天轮次均可通过链接返回。检索、窄屏键盘操作、图稿完整性及加载失败恢复已通过[本地回归检查](docs/verification.md#web-31-34)。本次未发布。
+**2026-12-15 已上线。** [访问 Yellow Rain](https://pannic17.github.io/GD-YellowRain/) · [核对线上源码版本](https://pannic17.github.io/GD-YellowRain/revision.txt)
 
-**发布方式**　自 2026-12-15 起，每次推送到 `main` 自动构建并发布。见[工作流](.github/workflows/validate.yml)与[部署状态](https://github.com/Pannic17/GD-YellowRain/actions/workflows/validate.yml)。
+**后续发布**　本机仓库每次在 `main` 提交后，自动从该提交构建并同步推送 `main` 与 `gh-pages`。GitHub Pages 从发布分支根目录更新。安装与重试见 [README](README.md)。
 
 网站面向三种阅读需求。初次访问者能看到项目的美术和主题，设计与制作成员能找到可执行的规则，回查旧方案的人能读到当时的完整上下文。导读、交互示意和路线图都不能替代完整 GDD。
 
@@ -69,9 +69,9 @@
 | --- | --- | --- |
 | [x] WEB-41 | 在项目根目录运行 `npm run build` | [构建链](package.json)依次完成内容生成、图稿校验、许可生成、严格类型检查与 Vite 构建。下载原件可核对哈希，文集和图稿清单没有失效引用 |
 | [x] WEB-42 | 用 `npm run preview` 检查生产产物 | 首页 → 生产专题 → 路线图 → 原始资料，检索 → 目标段落 → 下载，图稿 → 返回正文三条路径可走通。另查版权页及第三方许可。把视口、操作、结果和限制写入[验证记录](docs/verification.md) |
-| [~] WEB-43 | 每次推送到 `main` 由 GitHub Actions 自动发布 | 仅部署校验通过的 `dist/`。核对工作流、[线上版本](https://pannic17.github.io/GD-YellowRain/revision.txt)、子路径、图稿、原件下载与许可。保留 `gh-pages` 历史 |
+| [x] WEB-43 | 从已提交源码构建，通过 `gh-pages` 发布 | 本机 `main` 提交触发[发布脚本](scripts/publish_pages.py)，核对内置部署、[线上版本](https://pannic17.github.io/GD-YellowRain/revision.txt)、正文、原件和许可 |
 
-WEB-41 与 WEB-42 于 2026-12-15 通过本地检查，详见[发布验证记录](docs/verification.md#web-41-43)。
+WEB-41 至 WEB-43 于 2026-12-15 完成首次线上核验，详见[发布验证记录](docs/verification.md#web-41-43)。后续版本以实际部署结果为准。
 
 每次内容变化先更新来源、版本关系和完整正文，再生成索引与发布副本。游戏里的制作结论只在 [ROADMAP.md](ROADMAP.md) 维护。本站核验记录只证明网页展示和文件完整性。
 

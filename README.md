@@ -68,13 +68,21 @@ npm.cmd run preview
 
 仓库：<https://github.com/Pannic17/GD-YellowRain>。
 
-[线上站点](https://pannic17.github.io/GD-YellowRain/) 由 [GitHub Actions](https://github.com/Pannic17/GD-YellowRain/actions/workflows/validate.yml) 自动部署。2026-12-15 起，推送或合并到 `main` 即触发[发布工作流](.github/workflows/validate.yml)。本地保存、未推送的提交和其他分支不触发线上更新。
+[线上站点](https://pannic17.github.io/GD-YellowRain/) 通过 GitHub Pages 的 `gh-pages` 根目录发布。已按 2026-12-15 的要求在本机 Yellow Rain 仓库安装 [post-commit 钩子](scripts/post-commit)。**每次在这份仓库的 main 分支提交，都会自动推送源码和网站到公开仓库。** 只保存文件、提交其他分支或直接在 GitHub 网页编辑源码都不会运行本机钩子。
 
-1. 在 `main` 提交本次需要发布的内容，执行 `git push origin main`。旧入口 `.\publish-pages.ps1` 只在工作区干净且远端正确时推送已提交的 `main`。
-2. 工作流使用锁文件安装依赖，生成文档与许可，校验图稿、类型、原件和构建产物。只有检查通过才会将 `dist/` 部署到 `github-pages` 环境。失败时保留上次成功版本。
-3. 对照 [线上版本](https://pannic17.github.io/GD-YellowRain/revision.txt) 与本次提交 SHA，复查正文、图稿、下载和[版权页](https://pannic17.github.io/GD-YellowRain/#/license)。如需重跑，在 Actions 中选择 `main` 手动执行。需要回退时用新的还原提交触发部署。
+1. [发布脚本](scripts/publish_pages.py)从本次提交导出隔离副本，不读取未提交的网页改动。使用 `npm ci` 安装锁定依赖，执行生产构建、文档与图稿校验、许可比对。
+2. 脚本为 `dist/` 创建新的静态站点提交，继承现有 `gh-pages` 历史，通过一次 `git push --atomic` 同时更新源码和发布分支。不切换分支，不强推。GitHub 在接收发布分支后异步部署。
+3. 检查[内置部署记录](https://github.com/Pannic17/GD-YellowRain/actions)及[线上版本](https://pannic17.github.io/GD-YellowRain/revision.txt)。线上版本应等于 `git rev-parse HEAD`。核验[版权与许可](https://pannic17.github.io/GD-YellowRain/#/license)及下载。首次发布会花时间安装依赖，提交命令须等待构建和推送结束。
 
-Pages 来源应保持为 GitHub Actions。`gh-pages` 只保留历史记录，不再向该分支写入构建结果。部署使用工作流临时权限，无需在仓库中保存个人令牌。
+**发布失败时**，Git 仍会保留本地提交。先核对钩子输出和 `git ls-remote origin refs/heads/main refs/heads/gh-pages`，解决构建、认证或分支冲突后运行 `python scripts/publish_pages.py` 或 `.\publish-pages.ps1` 重试当前提交。不要仅推送 `main`。自定义 [Actions 工作流](.github/workflows/validate.yml)只提供手动校验，发布不依赖自定义云端作业。
+
+**新克隆**不继承本地钩子。需要 Git for Windows、Node.js 22.12+、npm、Python 3 和该仓库的 GitHub 推送权限。核实 `origin` 为项目 HTTPS 地址，检查 `git rev-parse --git-path hooks` 为 `.git/hooks`，并确认不存在同名钩子，再在仓库根目录运行下面的命令。它会拒绝覆盖现有钩子。
+
+```powershell
+[IO.File]::Copy((Resolve-Path -LiteralPath scripts\post-commit).Path, (Join-Path (Get-Location).Path '.git\hooks\post-commit'), $false)
+```
+
+如需暂停本机自动发布，在确认该文件仍是本项目钩子后，将 `.git/hooks/post-commit` 改名为 `post-commit.disabled`。恢复时改回原名。其他仓库不受影响。
 
 本项目没有匹配的 AI-GitSync 配置；当前按用户指定的独立远端直接管理，可在需要时另行纳入沙箱同步。
 

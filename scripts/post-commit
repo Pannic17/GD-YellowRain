@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+[ "$(git symbolic-ref -q HEAD || true)" = refs/heads/main ] || exit 0
+unset $(git rev-parse --local-env-vars)
+exec python scripts/publish_pages.py

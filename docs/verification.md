@@ -113,4 +113,6 @@
 
 - WEB-41 通过。生产构建和原件校验覆盖 25 篇正文、8 张原始图稿、完整文集、原始下载和许可。对照本机 AllPower 根目录许可，替换项目名后全文一致。
 - WEB-42 通过。本地 Chrome 以 1366 × 880 访问生产预览，依次从首页进入生产专题、路线图和阶段目标，检索 `Command Override` 后核对高亮及原始 Word 的下载字节，再从图稿预览返回关联正文。版权页正文与项目许可一致，许可和第三方声明均可下载。
-- WEB-43 将 Pages 来源从 `gh-pages` 切换到 GitHub Actions，保留原站地址、HTTPS 和旧分支历史。线上版本以工作流及 `revision.txt` 为准。
+- WEB-43 首次自定义云端构建因账户账单限制未能启动，随后恢复 `gh-pages` 根目录发布并保留 HTTPS。源码 [628f968](https://github.com/Pannic17/GD-YellowRain/commit/628f9684295be18d282e4f378351fc4058db5acd) 对应发布提交 [b60518c](https://github.com/Pannic17/GD-YellowRain/commit/b60518c7a097196502e20776ba66c39618508711)，[原生 Pages 部署](https://github.com/Pannic17/GD-YellowRain/actions/runs/49460578922)成功。线上 `revision.txt` 与源码 SHA 一致。
+- 在公开子路径重复 WEB-42 的 Chrome 检查，原始 Word 下载、图片、正文、版权页、4,246 字节许可和 17,031 字节第三方许可均通过。以上是该次发布的快照。
+- 后续采用仓库专用 `post-commit` 钩子。每次发布按 `revision.txt` 对照本机提交和 GitHub 原生部署记录，避免验收文档自行触发无限次发布。
