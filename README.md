@@ -1,5 +1,7 @@
 # Yellow Rain 设计档案
 
+**[访问 Yellow Rain 网站](https://pannic17.github.io/GD-YellowRain/)** · [完整文档库](https://pannic17.github.io/GD-YellowRain/#/documents) · [制作路线图](https://pannic17.github.io/GD-YellowRain/#/roadmap) · [图稿库](https://pannic17.github.io/GD-YellowRain/#/images)
+
 Vite + TypeScript + Vue 3 + Vue Router 的设计文档网站。以完整输出文档为主线，覆盖概设、意象、美术、能力生态、蝴蝶镇、冰块镇、信件镇、酒吧、叙事程序框架和生产流程；保留 14 条设计讨论的完整已取得正文。
 
 ## 阅读与检索
@@ -15,26 +17,26 @@ Vite + TypeScript + Vue 3 + Vue Router 的设计文档网站。以完整输出�
 
 2026-12-15 第二阶段增加以下入口。网站任务进度见 [Website-Roadmap.md](Website-Roadmap.md)，游戏制作状态只取自 [ROADMAP.md](ROADMAP.md)。
 
-| 路由 | 用途 |
+| 网站直达 | 用途 |
 | --- | --- |
-| `#/design/production` | 首关候选、阶段目标和制作路线图 |
-| `#/roadmap?task=VS-12` | 按稳定编号定位任务，按阶段查阅验收条件。制作计划独立于设计稿计数 |
-| `#/design/butterfly` | 玫瑰园到尾声的五段原文、图稿与对照稿 |
-| `#/design/abilities` | 选择庭院或拱门，演示库存变化。可查六项能力原文，重置后重新试验 |
-| `#/design/ice` | 冰与环境磁场的职责及修订来源 |
+| [生产与验收](https://pannic17.github.io/GD-YellowRain/#/design/production) | 首关候选、阶段目标和制作路线图 |
+| [群体与资源原型 · VS-12](https://pannic17.github.io/GD-YellowRain/#/roadmap?task=VS-12) | 按稳定编号定位任务，按阶段查阅验收条件。制作计划独立于设计稿计数 |
+| [蝴蝶镇与显现](https://pannic17.github.io/GD-YellowRain/#/design/butterfly) | 玫瑰园到尾声的五段原文、图稿与对照稿 |
+| [能力与生态](https://pannic17.github.io/GD-YellowRain/#/design/abilities) | 选择庭院或拱门，演示库存变化。可查六项能力原文，重置后重新试验 |
+| [冰块镇](https://pannic17.github.io/GD-YellowRain/#/design/ice) | 冰与环境磁场的职责及修订来源 |
 
 `npm run content` 从根目录生成路线图索引和原文下载。维护任务时保留编号、日期、建议段落与状态标记。运行 `npm run build` 会一并更新。参考文件与设计稿分别处理，网站路线图和来源说明按文件下载，项目规则链接指向源码仓库。网页演示只用示意值。
 
 ## 当前收录
 
-2026-12-15 完成[网站第一阶段](Website-Roadmap.md)。11 份输出文档和 14 篇讨论全文共 312,672 个字符，包含不同版本及讨论中的重复引用。进入 `#/documents` 查看前四篇项目资料，或在专题中直接阅读。原始文件与版本差异见[内容来源](docs/CONTENT_SOURCES.md)。
+2026-12-15 完成[网站第一阶段](Website-Roadmap.md)。11 份输出文档和 14 篇讨论全文共 312,672 个字符，包含不同版本及讨论中的重复引用。进入 [完整文档库](https://pannic17.github.io/GD-YellowRain/#/documents) 查看前四篇项目资料，或在专题中直接阅读。原始文件与版本差异见[内容来源](docs/CONTENT_SOURCES.md)。
 
-| 新增资料 | 站内地址 |
+| 新增资料 | 在线阅读 |
 | --- | --- |
-| Vertical Slice 阶段与目标 | `#/documents/slice-goals` |
-| 项目概设 · 区域修订稿 | `#/documents/project-concept` |
-| 蝴蝶镇核心交互系统设计文档 · 项目稿 | `#/documents/butterfly-core` |
-| 蝴蝶镇概念设计 · 图文合稿 | `#/documents/butterfly-concept` |
+| Vertical Slice 阶段与目标 | [阅读全文](https://pannic17.github.io/GD-YellowRain/#/documents/slice-goals) |
+| 项目概设 · 区域修订稿 | [阅读全文](https://pannic17.github.io/GD-YellowRain/#/documents/project-concept) |
+| 蝴蝶镇核心交互系统设计文档 · 项目稿 | [阅读全文](https://pannic17.github.io/GD-YellowRain/#/documents/butterfly-core) |
+| 蝴蝶镇概念设计 · 图文合稿 | [阅读全文](https://pannic17.github.io/GD-YellowRain/#/documents/butterfly-concept) |
 
 生产构建后运行 `python scripts/verify-document-sources.py`，用 Python 3 标准库核对原件、压缩包内正文和附件、发布副本、索引、文集与下载。该校验不会修改文件。
 
